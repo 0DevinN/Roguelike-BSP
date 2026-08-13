@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Devin\\Roguelike BSP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\dungeonbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\dungeonbootstrap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\mapgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\binaryspacepartitioning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\binaryspacepartitioning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|c:\\users\\devin\\roguelike bsp\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83E9B6A2-EFDB-F568-1565-D489CFB87E97}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:04:54.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:04:32.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DungeonBootstrap.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\DungeonBootstrap.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DungeonBootstrap.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\DungeonBootstrap.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DungeonBootstrap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:03:49.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BinarySpacePartitioning.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\BinarySpacePartitioning.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BinarySpacePartitioning.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\BinarySpacePartitioning.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BinarySpacePartitioning.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:03:01.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraFollow.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:02:48.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MapGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\MapGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MapGenerator.cs",
+              "ToolTip": "C:\\Users\\Devin\\Roguelike BSP\\Assets\\Scripts\\MapGenerator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MapGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T13:01:59.663Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
