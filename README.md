@@ -2,14 +2,14 @@
 
 ## SP25
 
-[LÃ¤nk till credits](https://github.com/Timearchitect/frontend-22-VC-/wiki/Credits)
+[Länk till credits](https://github.com/Timearchitect/frontend-22-VC-/wiki/Credits)
 
 ## Om projektet
 
 Detta är ett repository för ett [examensarbete](https://docs.google.com/document/d/1SZkBWDGFPLLa5hlYZZjIUfqgCwMHedp7lyt50gcwKqM/edit?tab=t.0) där fokus ligger på procedural generation. detta projekt använder Binary Space Partitioning för att generera en map. 
 
 # Om metoden
-Metoden som anvÃ¤ndes för att generera kartan var Binary Space Overlap (BSP) och valdes ut som ett effektivt sätt att generera en karta som är annorlunda varje gång man genererar den. 
+Metoden som användes för att generera kartan var Binary Space Overlap (BSP) och valdes ut som ett effektivt sätt att generera en karta som är annorlunda varje gång man genererar den. 
 Detta uppnåddes genom att skapa "rum" som först delas upp i två delar som sen används för att delas ytterligare en gång. Processen fortsätter sedan tills området består av mindre sektioner som kan användas för rum.
 
 ![image1](https://github.com/0DevinN/Roguelike-BSP/blob/main/Screenshot%202026-08-07%20234527.png)
